@@ -1,0 +1,2 @@
+This is a test file that can be deleted using the DELETE method.
+You can delete this file by sending a DELETE request to: http://localhost:8080/upload/test_delete.txt 
